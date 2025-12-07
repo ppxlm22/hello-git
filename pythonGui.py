@@ -21,20 +21,20 @@ img = img.resize((600, 350))
 photo = ImageTk.PhotoImage(img)
 
 canvas.create_image(400, 250, image=photo, anchor="center")
-canvas.create_text(400, 480, text="My Picture", font=("Arial", 18, "bold"), fill="blue")
+canvas.create_text(400, 480, text="My Picture", font=("Arial", 22, "bold"), fill="blue")
 
 # เพิ่ม Label ด้านล่าง
-label = ttk.Label(frame, text="ภาพตัวอย่างจากโฟลเดอร์ Images", font=("Arial", 12))
+label = ttk.Label(frame, text="Exemple Images", font=("Arial", 12))
 label.pack(pady=10)
 
 # เพิ่มปุ่มควบคุม
 button_frame = ttk.Frame(frame)
 button_frame.pack(pady=10)
 
-btn_exit = ttk.Button(button_frame, text="ปิดโปรแกรม", command=root.destroy)
+btn_exit = ttk.Button(button_frame, text="Close Program", command=root.destroy)
 btn_exit.pack(side="right", padx=5)
 
-btn_info = ttk.Button(button_frame, text="ข้อมูลภาพ", command=lambda: label.config(text="ขนาดภาพ: 600x350 px"))
+btn_info = ttk.Button(button_frame, text="Image Info", command=lambda: label.config(text="Image size: 600x350 px"))
 btn_info.pack(side="right", padx=5)
 
 root.mainloop()
