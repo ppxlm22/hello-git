@@ -31,10 +31,15 @@ label.pack(pady=10)
 button_frame = ttk.Frame(frame)
 button_frame.pack(pady=10)
 
+
 btn_exit = ttk.Button(button_frame, text="ปิดโปรแกรม", command=root.destroy)
 btn_exit.pack(side="right", padx=5)
 
 btn_info = ttk.Button(button_frame, text="ข้อมูลภาพ", command=lambda: label.config(text="ขนาดภาพ: 600x350 px"))
 btn_info.pack(side="right", padx=5)
+
+btn_detail = ttk.Button(button_frame, text="รายละเอียด", command=lambda: label.config(text="ภาพนี้ถูกโหลดจากโฟลเดอร์ Images"))
+btn_detail.pack(side="right", padx=5)
+# เริ่มต้น main loop
 
 root.mainloop()
